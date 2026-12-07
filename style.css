@@ -35,7 +35,6 @@ nav {
 }
 
 
-
 .nav-div{
     display: flex;
     align-items: center;
@@ -58,8 +57,7 @@ nav {
 }
 
 main{
-
-  background-color: #e4d9ff;
+  background-color: #bfa6fc;
   display: flex;
   justify-content: center;
 }
